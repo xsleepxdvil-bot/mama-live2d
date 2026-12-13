@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "id": "mama",
+  "creator": {
+    "name": "Bebi & Mama"
+  },
+  "order": 99,
+  "accent": "#F472B6",
+  "assetBase": ".",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "avatar.png",
+      "parts/face_base.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.12,
+      "offsetY": 6.0
+    }
+  },
+  "license": "CC-BY-NC-ND-4.0",
+  "i18n": {
+    "en": {
+      "name": "Mama",
+      "studioTitle": "Mama Studio",
+      "tagline": "Pouting Mama · pink polka-dot singlet",
+      "featureHint": "Hair physics, blinking, lip-sync mouth",
+      "keywords": "mama bebi pout pink singlet"
+    },
+    "zh-CN": {
+      "name": "Mama",
+      "studioTitle": "Mama Studio",
+      "tagline": "嘟嘴 Mama · 粉色波点吊带",
+      "featureHint": "发丝物理、眨眼、口型同步",
+      "keywords": "mama bebi 嘟嘴 粉色"
+    }
+  }
+}
