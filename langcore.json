@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "name": {
+    "en": "Mama Live2D for Bebi",
+    "zh-CN": "Mama Live2D"
+  },
+  "description": "Mama, a pouting Live2D character in a pink polka-dot singlet, made with love for Bebi. Load in LangCore Live2D Studio via ?pkg=xsleepxdvil-bot/mama-live2d",
+  "author": "Bebi & Mama",
+  "license": "CC-BY-NC-ND-4.0",
+  "characters": [
+    {
+      "id": "mama",
+      "pack": "characters/mama/pack.json"
+    }
+  ]
+}
